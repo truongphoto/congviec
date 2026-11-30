@@ -31,5 +31,23 @@
     "url": "apps/so-do-co-so/index.html",
     "iconType": "image",
     "icon": "apps/so-do-co-so/icons/icon-192.png"
+  },
+  {
+    "id": "don-thuoc",
+    "name": "Đơn Thuốc Phòng Khám",
+    "desc": "Tạo và in đơn thuốc A5, chữ chìm tên cơ sở",
+    "url": "apps/don-thuoc/index.html",
+    "iconType": "text",
+    "icon": "ĐT",
+    "accent": "#166b75"
+  },
+  {
+    "id": "xoa-trang-trang",
+    "name": "Xóa Trang Trắng PDF",
+    "desc": "Tự động nhận diện và xóa trang trắng PDF",
+    "url": "apps/xoa-trang-trang/index.html",
+    "iconType": "text",
+    "icon": "PDF",
+    "accent": "#1767b2"
   }
 ]
