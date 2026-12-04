@@ -1,9 +1,9 @@
 [
   {
-    "id": "nen-pdf",
-    "name": "Nén PDF",
-    "desc": "Nén PDF trực tiếp trên trình duyệt",
-    "url": "apps/nen-pdf/index.html",
+    "id": "xu-ly-pdf",
+    "name": "Xử Lý PDF",
+    "desc": "Nén PDF, Ảnh → PDF, Chỉnh sửa trang PDF",
+    "url": "apps/xu-ly-pdf/index.html",
     "iconType": "text",
     "icon": "PDF",
     "accent": "#dc2626"
@@ -40,14 +40,5 @@
     "iconType": "text",
     "icon": "ĐT",
     "accent": "#166b75"
-  },
-  {
-    "id": "xoa-trang-trang",
-    "name": "Xóa Trang Trắng PDF",
-    "desc": "Tự động nhận diện và xóa trang trắng PDF",
-    "url": "apps/xoa-trang-trang/index.html",
-    "iconType": "text",
-    "icon": "PDF",
-    "accent": "#1767b2"
   }
 ]
