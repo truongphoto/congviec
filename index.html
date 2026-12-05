@@ -38,7 +38,7 @@
 <aside class="sidebar" id="sidebar">
   <div class="brand"><img src="assets/app-icon-192.png" alt=""><div><strong>CÔNG VIỆC</strong><small>Trung tâm phần mềm</small></div></div>
   <div class="nav" id="nav"></div>
-  <div class="footer">Tác giả: Ngô Quang Trường (TRƯỜNG GPP) Liên Hệ : 0829076979<br><span class="version">Phiên bản 2.4.27</span></div>
+  <div class="footer">Tác giả: Ngô Quang Trường (TRƯỜNG GPP) Liên Hệ : 0829076979<br><span class="version">Phiên bản 2.4.28</span></div>
 </aside>
 <main class="main">
   <header class="topbar">
@@ -88,7 +88,7 @@ const FALLBACK_APPS=[
  {"id": "don-thuoc", "name": "Đơn Thuốc Phòng Khám", "desc": "Tạo và in đơn thuốc A5, chữ chìm tên cơ sở", "url": "apps/don-thuoc/index.html", "iconType": "text", "icon": "ĐT", "accent": "#166b75"},
  {"id": "sop-gpp", "name": "SOP GPP", "desc": "Tạo hồ sơ SOP GPP và SOP KSĐB", "url": "apps/sop-gpp/index.html", "iconType": "image", "icon": "apps/sop-gpp/icon-192.png"}
 ];
-const CURRENT_VERSION='2.4.27';
+const CURRENT_VERSION='2.4.28';
 let APPS=[];
 let deferredInstallPrompt=null;
 let swRegistration=null;
@@ -148,6 +148,8 @@ async function loadApps(){
     if(!response.ok) throw new Error('apps.json');
     const data=await response.json();
     APPS=Array.isArray(data)&&data.length?data:FALLBACK_APPS;
+    // Danh mục cũ không được ghi đè danh mục đã tích hợp của phiên bản này.
+    if(FALLBACK_APPS.some(app=>!APPS.some(item=>item.id===app.id))) APPS=FALLBACK_APPS;
   }catch(_){APPS=FALLBACK_APPS}
   renderApps();
   const initial=location.hash.slice(1);if(initial)openApp(initial,false);
