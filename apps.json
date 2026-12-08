@@ -2,7 +2,7 @@
   {
     "id": "xu-ly-pdf",
     "name": "Xử Lý PDF",
-    "desc": "Nén PDF, Ảnh → PDF, Chỉnh sửa trang PDF",
+    "desc": "Nén PDF, Ảnh → PDF, Chỉnh sửa trang PDF, Cắt PDF",
     "url": "apps/xu-ly-pdf/index.html",
     "iconType": "text",
     "icon": "PDF",
@@ -40,5 +40,13 @@
     "iconType": "text",
     "icon": "ĐT",
     "accent": "#166b75"
+  },
+  {
+    "id": "sop-gpp",
+    "name": "SOP GPP",
+    "desc": "Tạo hồ sơ SOP GPP và SOP KSĐB",
+    "url": "apps/sop-gpp/index.html",
+    "iconType": "image",
+    "icon": "apps/sop-gpp/icon-192.png"
   }
 ]

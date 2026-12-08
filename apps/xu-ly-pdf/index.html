@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Xử Lý PDF</title>
 <style>*{box-sizing:border-box}html,body{height:100%;margin:0}body{display:flex;flex-direction:column;background:#f4f7fb;color:#173653;font:14px system-ui,sans-serif}nav{display:flex;gap:6px;padding:8px 12px;background:#fff;border-bottom:1px solid #dbe3ec;flex-wrap:wrap}button{font:inherit;font-weight:650;border:1px solid #dbe3ec;background:white;color:#173653;border-radius:8px;padding:9px 14px;cursor:pointer}button:hover{background:#eff6ff}button[aria-selected=true]{background:#173653;color:#fff;border-color:#173653}iframe{border:0;flex:1;min-height:0;width:100%;background:white}button:focus-visible{outline:2px solid #2563eb;outline-offset:2px}</style></head>
-<body><nav aria-label="Công cụ xử lý PDF"><button data-tool="nen" aria-selected="false">Nén PDF</button><button data-tool="anh" aria-selected="false">Ảnh → PDF</button><button data-tool="sua" aria-selected="false">Chỉnh Sửa Trang PDF</button></nav><iframe title="Công cụ xử lý PDF" id="tool"></iframe>
+<body><nav aria-label="Công cụ xử lý PDF"><button data-tool="nen" aria-selected="false">Nén PDF</button><button data-tool="anh" aria-selected="false">Ảnh → PDF</button><button data-tool="sua" aria-selected="false">Chỉnh Sửa Trang PDF</button><button data-tool="cat" aria-selected="false">Cắt PDF</button></nav><iframe title="Công cụ xử lý PDF" id="tool"></iframe>
 <script>
-const paths={nen:'../nen-pdf/index.html',anh:'../nen-pdf/anh-pdf.html',sua:'../xoa-trang-trang/index.html'};
+const paths={nen:'../nen-pdf/index.html',anh:'../nen-pdf/anh-pdf.html',sua:'../xoa-trang-trang/index.html',cat:'../cat-pdf/index.html'};
 const buttons=[...document.querySelectorAll('[data-tool]')],frame=document.getElementById('tool'),params=new URLSearchParams(location.search);let current='';
 function show(key){if(!Object.hasOwn(paths,key))key='nen';if(current===key)return;const url=new URL(paths[key],location.href);url.searchParams.set('cv',params.get('cv')||'2.4.26');frame.src=url.href;current=key;buttons.forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tool===key)));}
 buttons.forEach(b=>b.addEventListener('click',()=>show(b.dataset.tool)));show(params.get('tool')||'nen');
