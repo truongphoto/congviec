@@ -1,38 +1,38 @@
 {
   "nt-gpp": {
     "file": "nt-gpp.pdf",
-    "size": 469119,
-    "sha256": "ca3156be749ec1f8b27f70b05b84631d06048bfa144c4a9523563cf9cb6c9327",
+    "size": 464853,
+    "sha256": "34350bd377160dc560abd87b22094e2bf849160a7c669f79b421af33dc42e211",
     "pages": 33
   },
   "nt-ks": {
     "file": "nt-ks.pdf",
-    "size": 283250,
-    "sha256": "df0596d6b7dacd748fa09e4572c5b207be7322e0e07cc64be613ebe8f3fa15ab",
+    "size": 283057,
+    "sha256": "dab3d96b46129b819fdc013d7dcd0bc2b1c072c94d05a7bbf0c38340f2345e13",
     "pages": 13
   },
   "nt-both": {
     "file": "nt-both.pdf",
-    "size": 752096,
-    "sha256": "29300d6adb4c229a405e3b2703e6834c19e1d78307aefa11f1e8ea7232884b2d",
+    "size": 747637,
+    "sha256": "2590aa1592294b903b7d339bf83119a583a46fcdc0ee81c62f1ff21d24d461ad",
     "pages": 46
   },
   "qt-gpp": {
     "file": "qt-gpp.pdf",
-    "size": 469988,
-    "sha256": "b29c77d95f06919c6b465a92d818c9d9ef73a1e5adcc3e95cf3b063bc5b20525",
+    "size": 465844,
+    "sha256": "39842c2f5ec52b6471b274354a6693db589c7a35e9d03f8e476f795b385c2070",
     "pages": 33
   },
   "qt-ks": {
     "file": "qt-ks.pdf",
-    "size": 282022,
-    "sha256": "217884d8415926f5b0c856534c5640468ce2a0c9b7c0b9542dd40800642f908a",
+    "size": 281853,
+    "sha256": "8f54c65f0ba40f4270bdbb0e16b616913c434565fb0f7d625d039bcac877f6b3",
     "pages": 13
   },
   "qt-both": {
     "file": "qt-both.pdf",
-    "size": 751737,
-    "sha256": "2daa036e5e01266b759b0758f689b8d4f39e23426346fa6fc8b37c34e20af8ad",
+    "size": 747424,
+    "sha256": "deddf33c4734a05c32dbb86a8fafae119a490f3138c1e45fdad519f75c7642f8",
     "pages": 46
   }
 }

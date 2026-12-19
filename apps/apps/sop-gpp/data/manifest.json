@@ -1,0 +1,38 @@
+{
+  "nt-gpp": {
+    "file": "nt-gpp.pdf",
+    "size": 464853,
+    "sha256": "34350bd377160dc560abd87b22094e2bf849160a7c669f79b421af33dc42e211",
+    "pages": 33
+  },
+  "nt-ks": {
+    "file": "nt-ks.pdf",
+    "size": 283057,
+    "sha256": "dab3d96b46129b819fdc013d7dcd0bc2b1c072c94d05a7bbf0c38340f2345e13",
+    "pages": 13
+  },
+  "nt-both": {
+    "file": "nt-both.pdf",
+    "size": 747637,
+    "sha256": "2590aa1592294b903b7d339bf83119a583a46fcdc0ee81c62f1ff21d24d461ad",
+    "pages": 46
+  },
+  "qt-gpp": {
+    "file": "qt-gpp.pdf",
+    "size": 465844,
+    "sha256": "39842c2f5ec52b6471b274354a6693db589c7a35e9d03f8e476f795b385c2070",
+    "pages": 33
+  },
+  "qt-ks": {
+    "file": "qt-ks.pdf",
+    "size": 281853,
+    "sha256": "8f54c65f0ba40f4270bdbb0e16b616913c434565fb0f7d625d039bcac877f6b3",
+    "pages": 13
+  },
+  "qt-both": {
+    "file": "qt-both.pdf",
+    "size": 747424,
+    "sha256": "deddf33c4734a05c32dbb86a8fafae119a490f3138c1e45fdad519f75c7642f8",
+    "pages": 46
+  }
+}
